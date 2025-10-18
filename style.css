@@ -1,0 +1,59 @@
+html {
+    background-color: black;
+    color: whitesmoke;
+}
+
+body {
+    text-align: center;
+    padding: 0px;
+    font-family: "Roboto", sans-serif;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: column;
+}
+
+ul {
+    list-style: none;
+    padding-inline-start: 0px;
+}
+
+nav {
+    /* display: absolute;
+    top: 0px; */
+    justify-content: space-around;
+    background-color: rgb(238, 111, 0);
+    width: 100vw;
+    height: 2vw;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+
+}
+
+#section-1 {
+    color: rgb(238, 111, 0);
+}
+
+#Navigation-Bar li {
+    display: inline;
+
+}
+
+
+li {
+    margin: 4px;
+}
+
+img {
+    /* border: 50px solid rgba(0, 0, 255, 0); */
+    aspect-ratio: 1/1;
+    transform: scale(2);
+    border-radius: 10000000px;
+    border-width: 5px;
+    border-color: rgba(0, 0, 255, 0);
+    border-style: solid;
+}
